@@ -1,0 +1,5 @@
+---
+tags:
+  - public
+---
+The tortles of Haisen are solitary seafarers and coastal wanderers, carrying their homes on their backs and finding comfort in the knowledge that they are never truly without shelter. Their capital lies on the [[Slumbering Isles]], a drifting archipelago bound to the great [[The Aspidochelone|Aspidochelone]], which they revere as a living god. While they rarely construct permanent dwellings, the isles serve as a gathering place every 25 years during the height of Summer, when far-flung tortles return to reunite with kin, share stories, and renew their bond with the sea. Guided by a council of elders, their society prizes harmony with nature, viewing anything that harms the ocean, especially the corrosive [[Ghostveil]], with deep suspicion. To other races, they are seen as neutral, reclusive hermits, neither seeking nor avoiding the tides of politics, their loyalty belonging first and foremost to the waters that sustain them.

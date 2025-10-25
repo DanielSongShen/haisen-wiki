@@ -1,0 +1,5 @@
+---
+tags:
+  - public
+---
+In Summer, [[The Aspidochelone]] stirs from its long hibernation, drawing behind it a vast chain of floating islands made of driftwood, wreckage, coral fragments, and remains. As the Behemoth swims, its massive bulk and slow, deliberate strokes drive a narrow but forceful wake, churning the sea into a braided ribbon that can stretch for hundreds of miles. In its center, the current is murky and debris-laden, the surface broken by small wavelets rebounding from the moving islands, while the edges taper into calmer waters streaked with drifting foam and bright patches of coral and algae. Fish, scavengers, and seabirds flock to the wake to feed on the organic bounty shaken loose from the islands, making the current a moving feast that sweeps across the ocean. In Winter, when the Aspidochelone sleeps and the islands settle, the current vanishes, leaving only still waters and a stationary reef that endures until the next migration.

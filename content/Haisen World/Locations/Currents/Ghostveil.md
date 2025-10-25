@@ -1,0 +1,5 @@
+---
+tags:
+  - public
+---
+Skimming just below the surface, this lightning-fast current can appear with minimal warning, streaking across the ocean in pale, milky ribbons of turbulent water. Its acidity, born from the mingling of mineral-rich outflows from unstable geological vents and the chemical discharge of [[The Leviathan]], once played a vital role in keeping ecosystems in check, pruning overgrowth and curbing invasive species. In recent years, however, it has grown both more frequent and more potent, stripping away life far beyond what the surrounding waters can quickly replace. Moving faster than most surface flows, it can span thousands of miles in mere days, its path shifting unpredictably with unseeable forces from the deep. Warm yet corrosive, it leaves a faint haze above its wake and stark color boundaries in the sea, a visible mark of the devastation left behind.

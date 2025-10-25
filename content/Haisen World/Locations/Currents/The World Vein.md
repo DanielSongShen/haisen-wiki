@@ -1,0 +1,5 @@
+---
+tags:
+  - public
+---
+In the deepest reaches of Haisen’s ocean lies a colossal, cold river of water that flows unbroken along a north–south path. It moves with steady, unyielding progress, spanning dozens of miles wide, its depth swallowing the light of all but the rare magma vent or flicker of bioluminescence. For most of the year it is utterly stable, insulated from the chaos above by the crushing weight of the ocean. Yet twice annually, it performs one of the most dramatic transformations on the planet: in Spring, as the poles melt and fresh water enters the ocean, the World Vein draws the denser, saltier water from the equator toward both poles, while in Fall the cycle reverses, carrying dense, salty polar water back toward the equator. This inversion sends subtle ripples through the entire ocean, reshaping currents and civilization across the planet.
